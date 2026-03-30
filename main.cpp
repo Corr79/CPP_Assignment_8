@@ -3,7 +3,8 @@
 // Date: 3-26-26
 // Description: Assignment 8
 // Sales Tax Calculator
-// requires console.h, console.cpp, sales_tax.h, and sales_tax.cpp
+// requires header and implementaion files 
+// console.h, console.cpp, sales_tax.h, and sales_tax.cpp
 //**************************************************************
 
 // header files

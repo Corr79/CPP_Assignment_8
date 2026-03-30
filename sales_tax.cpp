@@ -1,3 +1,12 @@
+//**************************************************************
+// Author: Chad Orr
+// Date: 3-26-26
+// Description: Assignment 8
+// Sales Tax Calculator
+// implementation file for main.cpp
+//**************************************************************
+
+
 
 // needed for round()
 #include <cmath>
